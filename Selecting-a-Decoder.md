@@ -16,9 +16,15 @@ After you have installed the necessary decoder library you can select on of the 
 #include "AudioCodecs/CodecFLAC.h"   // https://github.com/pschatzmann/arduino-libflac.git
 #include "AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-idec
 
+// codecs
 OpusAudioDecoder opus;
 FLACDecoder flac;
 VorbisDecoder ogg;
 WAVDecoder pcm;
+// setup client
+WiFiClient wifi;
+I2SStream out;
+SnapClient client(wifi, out, opus);
+
 ```
 

@@ -2,9 +2,14 @@
 
 First you need to define the codec or audio format that snapcast is using in /etc/snapserver.conf
 ```
-   codec = pcm
+codec = pcm
 ```
-is selecting pcm the data will be provided as pcm. Supported values are flac, ogg, opus and pcm
+is selecting pcm the data will be provided as pcm. Supported values are flac, ogg, opus and pcm.
+The default sample rate is a bit high for pcm, so I suggest to adjust it as well e.g. with
+
+```
+sampleformat = 44100:16:2
+```
 
 ## Define the Decoder for the Arduino Client
 

@@ -1,10 +1,10 @@
 ## Define the Decoder on the Server
 
-First you need to define the codec that snapcast is using in /etc/snapserver.conf
+First you need to define the codec or audio format that snapcast is using in /etc/snapserver.conf
 ```
-   codec = opus
+   codec = pcm
 ```
-is selecting the opus decoder. Supported values are flac, ogg, opus and pcm
+is selecting pcm the data will be provided as pcm. Supported values are flac, ogg, opus and pcm
 
 ## Define the Decoder for the Arduino Client
 
@@ -20,7 +20,7 @@ After you have installed the necessary decoder library you can select on of the 
 OpusAudioDecoder opus;
 FLACDecoder flac;
 VorbisDecoder ogg;
-WAVDecoder pcm;
+CopyDecoder pcm;
 // setup client
 WiFiClient wifi;
 I2SStream out;

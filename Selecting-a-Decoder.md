@@ -8,7 +8,7 @@ is selecting pcm the data will be provided as pcm. Supported values are flac, og
 
 ## Define the Decoder for the Arduino Client
 
-After you have installed the necessary decoder library you can select on of the following decoders:
+You need to install the necessary decoder library first. Then you can use them in your sketch as follows:
 
 ```C++
 

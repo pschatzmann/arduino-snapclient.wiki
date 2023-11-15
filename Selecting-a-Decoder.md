@@ -27,4 +27,4 @@ I2SStream out;
 SnapClient client(wifi, out, opus);
 
 ```
-
+In the example above we defined all possible decoders, but we only use opus in the snap client.

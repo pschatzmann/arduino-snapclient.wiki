@@ -25,7 +25,7 @@ You need to install the necessary decoder library first. Then you can use them i
 OpusAudioDecoder opus;
 FLACDecoder flac;
 VorbisDecoder ogg;
-CopyDecoder pcm;
+WAVDecoder pcm;
 // setup client
 WiFiClient wifi;
 I2SStream out;

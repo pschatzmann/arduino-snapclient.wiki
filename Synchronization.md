@@ -11,10 +11,14 @@ The server is indicating with what delay each chunk should be played. The issue 
 
 By comparing the time differences between the server and the client we can determine if both clocks have the same speed and adjust the playback speed if there are some small differences.
 
-# Available Synchronization Implementations
+## Available Synchronization Implementations
 
-## SnapTimeSyncFixed
-We define the processing time and the resampling speed factor:
+### SnapTimeSyncFixed
 
+We define the processing time is ms and the resampling speed factor:
 
+```C++
+static SnapTimeSyncFixed synch(123, 1.0);
+client.begin(synch);
+```
 

@@ -1,1 +1,1 @@
-Welcome to the arduino-snapclient wiki!
+[Selecting a Decoder](https://github.com/pschatzmann/arduino-snapclient/wiki/Selecting-a-Decoder)

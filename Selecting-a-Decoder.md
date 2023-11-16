@@ -13,7 +13,8 @@ sampleformat = 44100:16:2
 
 ## Define the Decoder for the Arduino Client
 
-You need to install the necessary decoder library first. Then you can use them in your sketch as follows:
+You need to install the necessary decoder library first! (See the urls below). 
+Then you can use them in your __Arduino sketch__ as follows:
 
 ```C++
 

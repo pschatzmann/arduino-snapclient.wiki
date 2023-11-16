@@ -19,7 +19,7 @@ sampleformat = 44100:16:2
 You need to install the necessary decoder library first! (See the urls below). 
 Then you can use them in your __Arduino sketch__ as follows:
 
-### WAV
+### PCM (WAV)
 
 ```C++
 // codecs

@@ -32,4 +32,4 @@ The resampling speed factor is dynamically calculated by the system:
 static SnapTimeSyncDynamic synch(123, 10); 
 client.begin(synch);
 ```
-The resampling speed is adusted after every 10th update.
+The resampling speed is adjusted after every 10th update.

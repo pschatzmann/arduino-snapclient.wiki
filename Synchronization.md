@@ -21,4 +21,15 @@ We define the processing time is ms and the resampling speed factor:
 static SnapTimeSyncFixed synch(123, 1.0);
 client.begin(synch);
 ```
+Since begin will use a reference to synch, we can't use a local variable. So either use a global variable or a static one.
+
+### SnapTimeSyncDynamic
+
+We define the processing time is ms and how often the value is updated. 
+The resampling speed factor is dynamically calculated by the system:
+
+```C++
+static SnapTimeSyncDynamic synch(123, 10); 
+client.begin(synch);
+```
 

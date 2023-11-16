@@ -16,16 +16,10 @@ sampleformat = 44100:16:2
 You need to install the necessary decoder library first! (See the urls below). 
 Then you can use them in your __Arduino sketch__ as follows:
 
+### WAV
+
 ```C++
-
-#include "AudioCodecs/CodecOpus.h"   // https://github.com/pschatzmann/arduino-libopus.git
-#include "AudioCodecs/CodecFLAC.h"   // https://github.com/pschatzmann/arduino-libflac.git
-#include "AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-idec
-
 // codecs
-OpusAudioDecoder opus;
-FLACDecoder flac;
-VorbisDecoder ogg;
 WAVDecoder pcm;
 // setup client
 WiFiClient wifi;
@@ -33,4 +27,43 @@ I2SStream out;
 SnapClient client(wifi, out, opus);
 
 ```
-In the example above we defined all possible decoders, but we only use opus in the snap client.
+### Opus
+
+```C++
+#include "AudioCodecs/CodecOpus.h"   // https://github.com/pschatzmann/arduino-libopus.git
+
+// codecs
+OpusAudioDecoder opus;
+// setup client
+WiFiClient wifi;
+I2SStream out;
+SnapClient client(wifi, out, opus);
+
+```
+
+### FLAC
+
+```C++
+#include "AudioCodecs/CodecFLAC.h"   // https://github.com/pschatzmann/arduino-libflac.git
+
+// codecs
+FLACDecoder flac;
+// setup client
+WiFiClient wifi;
+I2SStream out;
+SnapClient client(wifi, out, flac);
+
+```
+### OGG Vorbis
+
+```C++
+#include "AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-idec
+
+// codecs
+VorbisDecoder ogg;
+// setup client
+WiFiClient wifi;
+I2SStream out;
+SnapClient client(wifi, out, ogg);
+
+```

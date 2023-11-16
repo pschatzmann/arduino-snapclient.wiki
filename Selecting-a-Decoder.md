@@ -6,7 +6,9 @@ Supported values are __flac, ogg, opus and pcm__.
 ```
 codec = pcm
 ```
-is selecting pcm the data will be provided as pcm. The default sample rate is a bit high for pcm, so I suggest to adjust it as well e.g. with
+is selecting pcm the data will be provided as pcm. 
+
+The default sample rate of 48000 is a bit high for pcm, so I suggest to adjust it as well e.g. with
 
 ```
 sampleformat = 44100:16:2

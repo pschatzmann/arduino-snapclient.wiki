@@ -1,2 +1,2 @@
-[Selecting a Decoder](https://github.com/pschatzmann/arduino-snapclient/wiki/Selecting-a-Decoder)
-[Synchronization](https://github.com/pschatzmann/arduino-snapclient/wiki/Synchronization)
+-[Selecting a Decoder](https://github.com/pschatzmann/arduino-snapclient/wiki/Selecting-a-Decoder)
+-[Synchronization](https://github.com/pschatzmann/arduino-snapclient/wiki/Synchronization)

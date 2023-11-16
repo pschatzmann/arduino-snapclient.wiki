@@ -1,11 +1,12 @@
 ## Define the Decoder on the Server
 
-First you need to define the codec or audio format that snapcast is using in /etc/snapserver.conf
+First you need to define the codec or audio format that snapcast is using in /etc/snapserver.conf. 
+Supported values are __flac, ogg, opus and pcm__.
+
 ```
 codec = pcm
 ```
-is selecting pcm the data will be provided as pcm. Supported values are flac, ogg, opus and pcm.
-The default sample rate is a bit high for pcm, so I suggest to adjust it as well e.g. with
+is selecting pcm the data will be provided as pcm. The default sample rate is a bit high for pcm, so I suggest to adjust it as well e.g. with
 
 ```
 sampleformat = 44100:16:2

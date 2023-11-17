@@ -57,3 +57,17 @@ I2SStream out;
 SnapClient client(wifi, out, flac);
 
 ```
+
+### OGG (Vorbis)
+
+```C++
+#include "AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-tremor
+
+// codecs
+VorbisDecoder ogg;
+// setup client
+WiFiClient wifi;
+I2SStream out;
+SnapClient client(wifi, out, ogg);
+
+```

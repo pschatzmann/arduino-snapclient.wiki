@@ -28,8 +28,9 @@ WAVDecoder pcm;
 WiFiClient wifi;
 I2SStream out;
 SnapClient client(wifi, out, opus);
-
 ```
+The WAVDecoder is part of the AudioTools.
+
 ### Opus
 
 ```C++
@@ -43,6 +44,8 @@ I2SStream out;
 SnapClient client(wifi, out, opus);
 
 ```
+You need to install [libopus](https://github.com/pschatzmann/arduino-libopus.git)
+
 
 ### FLAC
 
@@ -57,6 +60,7 @@ I2SStream out;
 SnapClient client(wifi, out, flac);
 
 ```
+You need to install [libflac](https://github.com/pschatzmann/arduino-libflac.git)
 
 ### OGG (Vorbis)
 
@@ -71,3 +75,4 @@ I2SStream out;
 SnapClient client(wifi, out, ogg);
 
 ```
+You need to install [libvorbis-tremor](https://github.com/pschatzmann/arduino-libvorbis-tremor.git). Currently it is only working with the low memory branch. 

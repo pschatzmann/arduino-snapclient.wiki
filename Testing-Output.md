@@ -32,6 +32,11 @@ sampleformat = 48000:16:2
 # Type codec:? to get codec specific options
 codec = opus
 ```
+Restart the server for the changed settings to become active
+```
+service snapserver restart
+```
+
 ## In Arduino
 
 - In the file SnapConfig.h in the Arduino Library Directory define your values for

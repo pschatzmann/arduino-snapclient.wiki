@@ -1,4 +1,8 @@
 ## On Linux
+Install snapcast and ffmpeg
+```
+sudo apt install snapclient snapserver ffmpeg
+```
 
 I am using __ffmpeg__ to test the functionality:
 

@@ -1,3 +1,5 @@
+## On Linux
+
 I am using __ffmpeg__ to test the functionality:
 
 In order to prevent the following error: __/tmp/snapfifo: Permission denied__, I executed the following command
@@ -27,10 +29,15 @@ sampleformat = 48000:16:2
 # Type codec:? to get codec specific options
 codec = opus
 ```
-In the file SnapConfig.h in the Arduino Library Directory define your values for
+## In Arduino
+
+- In the file SnapConfig.h in the Arduino Library Directory define your values for
 CONFIG_SNTP_SERVER
 CONFIG_WIFI_SSID
 CONFIG_WIFI_PASSWORD
 If you use PlatformIO you can provide this a parameter
+
+- Select one of the example sketches and make sure that you use the Opus Decoder
+- Build and deploy your sketch
 
 __Make sure that the ESP32 Core Debug Level is set to Warning or Error__ (in Arduino this is in the Tools menu)

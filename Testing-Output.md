@@ -17,7 +17,7 @@ Edit snapserver
 ```
 sudo nano /etc/snapserver.conf
 ```
-I recommend to use opus
+I recommend to use Opus
 ```
 # Default sample format
 sampleformat = 48000:16:2
@@ -32,3 +32,5 @@ CONFIG_SNTP_SERVER
 CONFIG_WIFI_SSID
 CONFIG_WIFI_PASSWORD
 If you use PlatformIO you can provide this a parameter
+
+__Make sure that the ESP32 Core Debug Level is set to Warning or Error__ (in Arduino this is in the Tools menu)

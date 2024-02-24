@@ -1,10 +1,9 @@
 ## On Linux
+I am using __ffmpeg__ to test the functionality:
 Install snapcast and ffmpeg
 ```
 sudo apt install snapclient snapserver ffmpeg
 ```
-
-I am using __ffmpeg__ to test the functionality:
 
 In order to prevent the following error: __/tmp/snapfifo: Permission denied__, I executed the following command
 ```

@@ -1,6 +1,6 @@
 I am using __ffmpeg__ to test the functionality:
 
-In order to prevent the following error: /tmp/snapfifo: Permission denied, I executed the following command
+In order to prevent the following error: __/tmp/snapfifo: Permission denied__, I executed the following command
 ```
 sudo sysctl fs.protected_fifos=0
 ```

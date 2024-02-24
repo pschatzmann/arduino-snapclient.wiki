@@ -40,4 +40,4 @@ If you use PlatformIO you can provide this a parameter
 - Select one of the example sketches and make sure that you use the Opus Decoder
 - Build and deploy your sketch
 
-__Make sure that the ESP32 Core Debug Level is set to Warning or Error__ (in Arduino this is in the Tools menu)
+__Make sure that the ESP32 Core Debug Level is set to Warning or Error__ (in Arduino this is in the Tools menu and in PlatformIO this is set with -DCORE_DEBUG_LEVEL )

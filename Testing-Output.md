@@ -44,7 +44,7 @@ service snapserver restart
   - CONFIG_WIFI_SSID
   - CONFIG_WIFI_PASSWORD
 
-  If you use PlatformIO you can provide this a parameter
+  If you use PlatformIO you can provide this a parameter. Alternatively you can set these values in the sketch by replacing the constants with your values and by calling setServerIP() to define the server address
 
 - Select one of the example sketches and make sure that you use the Opus Decoder
 - Build and deploy your sketch

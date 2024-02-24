@@ -27,4 +27,8 @@ sampleformat = 48000:16:2
 # Type codec:? to get codec specific options
 codec = opus
 ```
-
+In the file SnapConfig.h in the Arduino Library Directory define your values for
+CONFIG_SNTP_SERVER
+CONFIG_WIFI_SSID
+CONFIG_WIFI_PASSWORD
+If you use PlatformIO you can provide this a parameter

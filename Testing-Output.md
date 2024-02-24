@@ -36,7 +36,7 @@ codec = opus
   - CONFIG_WIFI_SSID
   - CONFIG_WIFI_PASSWORD
 
-    If you use PlatformIO you can provide this a parameter
+  If you use PlatformIO you can provide this a parameter
 
 - Select one of the example sketches and make sure that you use the Opus Decoder
 - Build and deploy your sketch

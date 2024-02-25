@@ -33,3 +33,14 @@ static SnapTimeSyncDynamic synch(123, 10);
 client.begin(synch);
 ```
 The resampling speed is adjusted after every 10th update.
+
+### [SnapTimeSyncDynamicSinceStart](https://pschatzmann.github.io/arduino-snapclient/html/class_snap_time_sync_dynamic_since_start.html)
+
+We define the processing time is ms and how often the value is updated. 
+The resampling speed factor is dynamically calculated by the system comparing the difference since the start:
+
+```C++
+static SnapTimeSyncDynamicSinceStart synch(123, 10); 
+client.begin(synch);
+```
+The resampling speed is adjusted after every 10th update.

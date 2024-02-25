@@ -5,7 +5,7 @@ The following logic is currently in place:
 
 ## Startup Synchronization
 
-The server is indicating with what delay each chunk should be played. The issue is that the processing time depends on the selected codec and output device, so the best to deal with this is to let the user define this processing time in the sketch.
+The server is indicating with what delay each chunk should be played. The issue is that the processing time depends on the selected codec and output device, so the best to deal with this is to let the user define this processing time in the sketch. If the playback is lagging compared with other devices, decrease the value!
 
 ## Clock Synchronization
 

@@ -13,7 +13,7 @@ By comparing the time differences between the server and the client we can deter
 
 ## Available Synchronization Implementations
 
-### SnapTimeSyncFixed
+### [SnapTimeSyncFixed](https://pschatzmann.github.io/arduino-snapclient/html/class_snap_time_sync_fixed.html)
 
 We define the processing time is ms and the resampling speed factor:
 
@@ -23,7 +23,7 @@ client.begin(synch);
 ```
 Since begin will use a reference to synch, we can't use a local variable. So either use a global variable or a static one.
 
-### SnapTimeSyncDynamic
+### [SnapTimeSyncDynamic](https://pschatzmann.github.io/arduino-snapclient/html/class_snap_time_sync_dynamic.html)
 
 We define the processing time is ms and how often the value is updated. 
 The resampling speed factor is dynamically calculated by the system:

@@ -1,4 +1,4 @@
 - The audio quality is very bad and the sound is suttering
   - Make sure that you set the log level to Warning or Error or you deactivate the logging
 - Do I need to define the Server IP address
-  - The Server IP address is determined with the help of MDNS when you use an ESP32. On other platforms you need to define the server IP address either in the configuration file or on the sketch.
+  - The Server IP address is determined with the help of MDNS when you use an ESP32. On other platforms you need to define the server IP address either in the configuration file (CONFIG_SNAPCAST_SERVER_HOST) or on the sketch (setServerIP()).

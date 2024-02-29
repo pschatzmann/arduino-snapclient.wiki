@@ -2,7 +2,12 @@ By default, the system uses the SnapProcessor class to manage the processing. Th
 
 ```C++
 SnapClient client(wifi, out, opus);
+
+void begin() {
+...
 client.begin();
+...
+}
 ```
 
 Alternatively you can select the SnapProcessorRTOS by providing your custom processor to the Snap Client (via setSnapProcesor()). Here the logic is that the Arduino loop is filling a RTOS queue and the decoder is fed by a separate RTOS task that gets the data from the queue. In the constructor of the SnapProcessorRTOS you need to define the queue size.
@@ -10,6 +15,11 @@ Alternatively you can select the SnapProcessorRTOS by providing your custom proc
 ```C++
 SnapProcessorRTOS rtos(1024*8); // define queue with 8 kbytes
 SnapClient client(wifi, out, opus);
+
+void begin(){
+...
 client.setSnapProcessor(rtos);
 client.begin();
+...
+}
 ```

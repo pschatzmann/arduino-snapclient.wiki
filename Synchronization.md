@@ -22,7 +22,7 @@ By comparing the time differences between the server and the client we can deter
 We define the processing time is ms and the resampling speed factor:
 
 ```C++
-SnapTimeSyncFixed synch(123, 1.0);
+SnapTimeSyncFixed synch(delay_ms, 1.0);
 void setup {
 ...
 client.begin(synch);
@@ -37,7 +37,7 @@ We define the processing time is ms and how often the value is updated.
 The resampling speed factor is dynamically calculated by the system:
 
 ```C++
-SnapTimeSyncDynamic synch(123, 10); 
+SnapTimeSyncDynamic synch(delay_ms, 10); 
 
 void setup(){
 ...
@@ -53,7 +53,7 @@ We define the processing time is ms and how often the value is updated.
 The resampling speed factor is dynamically calculated by the system comparing the difference since the start:
 
 ```C++
-SnapTimeSyncDynamicSinceStart synch(123, 10); 
+SnapTimeSyncDynamicSinceStart synch(delay_ms, 10); 
 
 void begin(){
 ...

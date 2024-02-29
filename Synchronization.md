@@ -9,7 +9,7 @@ The server is indicating with what delay each chunk should be played. The issue 
 - If the playback is lagging compared with other devices, increase the value!
 - If the playback is ahead, decrease the value: Negative values are allowed.
 
-The delay value is 0, the system is using the message_buffer_delay_ms (w/o any change) which is provided by the server.
+The delay value is 0, the system is using the message_buffer_delay_ms (w/o any change) which is provided by the server. If you use the SnapProcessorRTOS, the processing time is also impacted by your selected buffer size.
 
 ## Clock Synchronization
 

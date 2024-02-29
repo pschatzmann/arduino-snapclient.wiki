@@ -46,7 +46,7 @@ SnapClient client(wifi, out, opus);
 ```
 You need to install [libopus](https://github.com/pschatzmann/arduino-libopus.git)
 
-# Exerimental (not working yet)
+## Exerimental (not working yet)
 ### FLAC
 
 ```C++

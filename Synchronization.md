@@ -8,6 +8,7 @@ The following logic is currently in place:
 The server is indicating with what delay each chunk should be played. The issue is that the processing time depends on the selected codec and output device, so the best to deal with this is to let the user define this processing time in the sketch. 
 - If the playback is lagging compared with other devices, increase the value!
 - If the playback is ahead, decrease the value: Negative values are allowed.
+
 The delay value is 0, the system is using the message_buffer_delay_ms (w/o any change) which is provided by the server.
 
 ## Clock Synchronization

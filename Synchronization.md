@@ -19,7 +19,7 @@ By comparing the time differences between the server and the client we can deter
 
 ### [SnapTimeSyncFixed](https://pschatzmann.github.io/arduino-snapclient/html/class_snap_time_sync_fixed.html)
 
-We define the processing time is ms and the resampling speed factor:
+We define the processing time delay is ms and the resampling speed factor:
 
 ```C++
 SnapTimeSyncFixed synch(delay_ms, 1.0);

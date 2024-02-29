@@ -1,7 +1,7 @@
 By default, the system uses the SnapProcessor class to manage the processing. The logic is quite straight forward: it requests data from the server in the Arduino loop and just submits the audio data to the decoder. There is no buffering involved, except the one that is provided by your output device (e.g. I2S).
 
 ```C++
-SnapClient client(wifi, out, opus);
+SnapClient client(wifi, out, codec);
 
 void begin() {
 ...
@@ -14,7 +14,7 @@ Alternatively you can select the SnapProcessorRTOS by defining your custom proce
 
 ```C++
 SnapProcessorRTOS rtos(1024*8); // define queue with 8 kbytes
-SnapClient client(wifi, out, opus);
+SnapClient client(wifi, out, codec);
 
 void begin(){
 ...

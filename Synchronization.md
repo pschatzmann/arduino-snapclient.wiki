@@ -22,8 +22,12 @@ By comparing the time differences between the server and the client we can deter
 We define the processing time is ms and the resampling speed factor:
 
 ```C++
-static SnapTimeSyncFixed synch(123, 1.0);
+SnapTimeSyncFixed synch(123, 1.0);
+void setup {
+...
 client.begin(synch);
+...
+}
 ```
 Since begin will use a reference to synch, we can't use a local variable. So either use a global variable or a static one.
 
@@ -33,8 +37,13 @@ We define the processing time is ms and how often the value is updated.
 The resampling speed factor is dynamically calculated by the system:
 
 ```C++
-static SnapTimeSyncDynamic synch(123, 10); 
+SnapTimeSyncDynamic synch(123, 10); 
+
+void setup(){
+...
 client.begin(synch);
+...
+}
 ```
 The resampling speed is adjusted after every 10th update.
 
@@ -44,7 +53,12 @@ We define the processing time is ms and how often the value is updated.
 The resampling speed factor is dynamically calculated by the system comparing the difference since the start:
 
 ```C++
-static SnapTimeSyncDynamicSinceStart synch(123, 10); 
+SnapTimeSyncDynamicSinceStart synch(123, 10); 
+
+void begin(){
+...
 client.begin(synch);
+...
+}
 ```
 The resampling speed is adjusted after every 10th update.

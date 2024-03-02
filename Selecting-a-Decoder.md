@@ -1,18 +1,24 @@
 ## Define the Decoder on the Server
 
 First you need to define the codec or audio format that snapcast is using in __/etc/snapserver.conf__. 
-Supported values are __flac, ogg, opus and pcm__. My recommendation would be to use opus!
+Supported values are __flac, ogg, opus and pcm__. My __recommendation would be to use opus__!
 
+### Settings for PCM
 ```
 codec = pcm
 ```
 is selecting pcm the data will be provided as pcm. 
 
-The default sample rate of 48000 is a bit high for pcm, so I suggest to adjust it as well e.g. with
+The default server settings are a too high for PCM: I recommend to lower the following values:
 
 ```
-sampleformat = 44100:16:2
+# Default source stream read chunk size [ms]
+chunk_ms = 8
+
+# Buffer [ms]
+buffer = 500
 ```
+
 
 ## Define the Decoder for the Arduino Client
 
@@ -29,7 +35,15 @@ WiFiClient wifi;
 I2SStream out;
 SnapClient client(wifi, out, opus);
 ```
-The WAVDecoder is part of the AudioTools.
+The WAVDecoder is part of the AudioTools. If you use PCM with the default Processor, you need to increase the I2S buffer: e.g. 
+
+```C++
+  auto cfg = out.defaultConfig();
+  cfg.buffer_size = 512;
+  cfg.buffer_count = 40;
+  out.begin(cfg);
+```
+With the SnapProcessorRTOS, the buffering is done with the encoded data and the default i2s settings are ok.
 
 ### Opus
 

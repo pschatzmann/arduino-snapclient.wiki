@@ -7,6 +7,7 @@ codec = opus
 ```
 
 ### Settings for PCM
+The advantage of PCM is that it is a simple audio format and no additional codec library needs to be installed.
 ```
 codec = pcm
 ```

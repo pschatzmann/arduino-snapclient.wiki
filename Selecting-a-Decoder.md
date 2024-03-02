@@ -1,7 +1,7 @@
 ## Define the Decoder on the Server
 
 First you need to define the codec or audio format that snapcast is using in __/etc/snapserver.conf__. 
-Supported values are __flac, ogg, opus and pcm__. My __recommendation would be to use opus__!
+Currently supported values are __opus and pcm__. My __recommendation would be to use opus__!
 
 ### Settings for PCM
 ```

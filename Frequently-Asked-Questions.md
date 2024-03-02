@@ -7,3 +7,8 @@
   - The Server IP address is determined with the help of MDNS when you use an ESP32. 
   - On other platforms you must define the server IP address either in the configuration file (CONFIG_SNAPCAST_SERVER_HOST) or on the sketch (setServerIP()).
   - Even on the ESP32, I recommend to define the server address, since MDNS might fail.
+
+- When should I not use this project ?
+  - If you have a ESP32 with PSRAM and you are looking for a solution that just works, I suggest that you try out
+    - [Carlos Seher's SnapClient](https://github.com/CarlosDerSeher/snapclient) 
+    - [Jørgen Kragh Jakobsen's SnapClient](https://github.com/jorgenkraghjakobsen/snapclient) 

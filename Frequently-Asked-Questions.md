@@ -12,3 +12,4 @@
   - If you have a ESP32 with PSRAM and you are looking for a solution that just works, I suggest that you try out
     - [Carlos Seher's SnapClient](https://github.com/CarlosDerSeher/snapclient) 
     - [Jørgen Kragh Jakobsen's SnapClient](https://github.com/jorgenkraghjakobsen/snapclient) 
+  - Otherwise, or if you want to integrate this into your own Arduino Sketch - this is your project!    

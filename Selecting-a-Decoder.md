@@ -11,7 +11,7 @@ The advantage of PCM is that it is a simple audio format and no additional codec
 ```
 codec = pcm
 ```
-is selecting pcm the data will be provided as pcm. 
+is selecting pcm and the data will be provided as wav. 
 
 The default server settings are a too high for PCM: I recommend to lower the following values:
 

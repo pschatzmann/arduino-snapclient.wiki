@@ -1,4 +1,4 @@
-- The __audio quality__ is very bad and the sound is stuttering
+- The __audio quality__ is very bad and the sound is stuttering. I could not reproduce this issue with the proposed settings, but you still have a lot of options:
   - Make sure that you set the log level to Warning or Error or you deactivate the logging. 
   - Use the [Opus codec](https://github.com/pschatzmann/arduino-snapclient/wiki/Selecting-a-Decoder).
   - Try to increase the I2S Buffer

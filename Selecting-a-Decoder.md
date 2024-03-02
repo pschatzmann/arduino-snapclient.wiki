@@ -2,6 +2,9 @@
 
 First you need to define the codec or audio format that snapcast is using in __/etc/snapserver.conf__. 
 Currently supported values are __opus and pcm__. My __recommendation would be to use opus__!
+```
+codec = opus
+```
 
 ### Settings for PCM
 ```
@@ -18,7 +21,6 @@ chunk_ms = 8
 # Buffer [ms]
 buffer = 500
 ```
-
 
 ## Define the Decoder for the Arduino Client
 

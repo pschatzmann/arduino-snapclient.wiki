@@ -10,8 +10,8 @@
 - My ESP32 has __PSRAM__, how can I use it ?
   - Just activate PSRAM in the Arduino Tools Menu: The Buffers, Arrays and Queues use the default Allocator from the AudioTools which uses 
 PSRAM if it is available. This leaves you with the following available memory for your additional functionality: 
-  - With PSRAM Free Heap: 191696 / Free Heap PSRAM 4085075
-  - W/O PSRAM  Free Heap:  90548 / Free Heap PSRAM 0
+    - With PSRAM Free Heap: 191696 / Free Heap PSRAM 4085075
+    - W/O PSRAM  Free Heap:  90548 / Free Heap PSRAM 0
 
 - When should I not use this project ?
   - If you have a ESP32 with PSRAM and you are looking for a solution that just works, I suggest that you try out

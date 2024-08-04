@@ -36,7 +36,7 @@ WAVDecoder pcm;
 // setup client
 WiFiClient wifi;
 I2SStream out;
-SnapClient client(wifi, out, opus);
+SnapClient client(wifi, out, pcm);
 ```
 The WAVDecoder is part of the AudioTools. If you use PCM with the default Processor, you need to increase the I2S buffer: e.g. 
 

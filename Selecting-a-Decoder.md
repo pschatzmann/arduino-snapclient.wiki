@@ -57,7 +57,7 @@ With the SnapProcessorRTOS, the buffering is done with the encoded data and the 
 ### Opus
 
 ```C++
-#include "AudioCodecs/CodecOpus.h"   // https://github.com/pschatzmann/arduino-libopus.git
+#include "AudioTools/AudioCodecs/CodecOpus.h"   // https://github.com/pschatzmann/arduino-libopus.git
 
 // codecs
 OpusAudioDecoder opus;
@@ -73,7 +73,7 @@ You need to install [libopus](https://github.com/pschatzmann/arduino-libopus.git
 ### FLAC
 
 ```C++
-#include "AudioCodecs/CodecFLACFoxen.h"   // https://github.com/pschatzmann/arduino-libfoxenflac
+#include "AudioTools/AudioCodecs/CodecFLACFoxen.h"   // https://github.com/pschatzmann/arduino-libfoxenflac
 
 // codecs
 FLACDecoderFoxen flac;
@@ -88,7 +88,7 @@ You need to install [libfoxenflac](https://github.com/pschatzmann/arduino-libfox
 ### OGG (Vorbis)
 
 ```C++
-#include "AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-tremor
+#include "AudioTools/AudioCodecs/CodecVorbis.h" //https://github.com/pschatzmann/arduino-libvorbis-tremor
 
 // codecs
 VorbisDecoder ogg;

@@ -67,10 +67,10 @@ You need to install [libopus](https://github.com/pschatzmann/arduino-libopus.git
 ### FLAC
 
 ```C++
-#include "AudioCodecs/CodecFLAC.h"   // https://github.com/pschatzmann/arduino-libflac.git
+#include "AudioCodecs/CodecFLACFoxen.h"   // https://github.com/pschatzmann/arduino-libfoxenflac
 
 // codecs
-FLACDecoder flac;
+FLACDecoderFoxen flac;
 // setup client
 WiFiClient wifi;
 I2SStream out;

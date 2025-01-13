@@ -77,7 +77,7 @@ I2SStream out;
 SnapClient client(wifi, out, flac);
 
 ```
-You need to install [libflac](https://github.com/pschatzmann/arduino-libflac.git)
+You need to install [libfoxenflac](https://github.com/pschatzmann/arduino-libfoxenflac)
 
 ### OGG (Vorbis)
 
